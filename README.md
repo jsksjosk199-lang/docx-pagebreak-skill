@@ -62,6 +62,8 @@ python docx-pagebreak/scripts/section_breaks.py repair "原稿.docx" --out "处�
 
 ## 测试与适用范围
 
+真实月报、含姓名的工作文档及修复后的文件请保存在仓库之外。仓库的忽略规则覆盖常见 Word/WPS 文档和本地环境凭证；它不能清除已跟踪文件或替代上传前的隐私审查。
+
 脚本测试使用合成文档，不包含真实月报或姓名：
 
 ```bash

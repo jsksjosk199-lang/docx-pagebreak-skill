@@ -1,3 +1,17 @@
 __pycache__/
 *.py[cod]
 .venv/
+.pytest_cache/
+venv/
+
+# 真实月报、修复结果及临时办公文档（测试通过代码生成合成文档）
+*.docx
+*.docm
+*.doc
+*.wps
+~$*
+
+# 本地配置及凭证
+.env
+.env.*
+!.env.example
