@@ -2,6 +2,8 @@
 
 [简体中文](README.md) · [Skill instructions](docx-pagebreak/SKILL.md) · [Apache-2.0 license](LICENSE)
 
+[![Regression checks](https://github.com/jsksjosk199-lang/docx-pagebreak-skill/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/jsksjosk199-lang/docx-pagebreak-skill/actions/workflows/ci.yml) · Python 3.12 · Linux / Windows
+
 Repair misplaced manual page breaks, overlapping table headings and unwanted blank-page candidates in Chinese Word/WPS monthly reports. Install the Skill manually in Codex and provide your own formatting rules, or run the included read/repair helper directly.
 
 The helper is intentionally narrow: automatic repair supports uniquely identified, separate tables headed **本月完成工作 / 下月工作计划 / 问题复盘与总结** (completed work / next month's plan / retrospective). It refuses ambiguous boundaries or unsupported structures rather than guessing, and it writes a new file instead of overwriting the original.

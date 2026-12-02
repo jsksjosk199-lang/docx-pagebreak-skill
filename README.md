@@ -2,6 +2,8 @@
 
 [English guide](README.en.md) · [Skill 入口](docx-pagebreak/SKILL.md) · [安装](#安装到-codex)
 
+[![自动回归测试](https://github.com/jsksjosk199-lang/docx-pagebreak-skill/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/jsksjosk199-lang/docx-pagebreak-skill/actions/workflows/ci.yml) · Python 3.12 · Linux / Windows
+
 **用 Codex 或 Python 修复中文 Word/WPS 月报中表格标题上的分页符、重影与异常空白页候选。** 不覆盖原稿，不把所有复杂文档一概自动修改。
 
 ## 快速合成案例体验
