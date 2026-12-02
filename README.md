@@ -1,4 +1,22 @@
-# Word 分页修复与月报排版 Skill
+# Word/WPS 月报分页修复与排版 Skill
+
+[English guide](README.en.md) · [Skill 入口](docx-pagebreak/SKILL.md) · [安装](#安装到-codex)
+
+**用 Codex 或 Python 修复中文 Word/WPS 月报中表格标题上的分页符、重影与异常空白页候选。** 不覆盖原稿，不把所有复杂文档一概自动修改。
+
+## 快速合成案例体验
+
+无需上传或提供私人月报：
+
+```bash
+python -m pip install -r requirements.txt
+python examples/run_demo.py
+```
+
+演示会生成临时合成月报，检查错误分页，修复两个受支持的栏目边界，再验证原文件哈希。预期结构结果：标题内部手动分页符 **1 → 0**，两处栏目之间各保留 **1 个**真正的手动分页符，原稿未改变。演示不代表已在 Word/WPS 进行视觉渲染验收。
+
+2026-12-02 复核：Python 3.12.16 / python-docx 1.2.0 环境下原有 **5/5 项**合成文档回归测试通过。
+
 
 一个帮助 Codex 处理中文工作月报的 Skill。把 Word 月报和格式要求交给 Codex，它会根据你的要求检查表格、分页和版式，保留原稿信息，并交付可编辑的副本。
 
@@ -75,3 +93,5 @@ python -m unittest discover -s tests -v
 ## 许可
 
 Copyright 2026 jsksjosk199-lang。按 [Apache License 2.0](LICENSE) 开源，版权及归属通知见 [NOTICE](NOTICE)。技能目录也附带同样的许可和归属文件，便于单独复制时保留。该协议允许商业使用和修改；分发时须遵守协议中的版权、许可、NOTICE 和修改说明等要求。`python-docx` 等第三方依赖遵循各自的许可。
+
+如果这个技能帮你解决过分页问题，欢迎 Star 收藏；也欢迎提交 [脱敏问题反馈](https://github.com/jsksjosk199-lang/docx-pagebreak-skill/issues)。不要公开真实月报、个人信息或单位资料。
